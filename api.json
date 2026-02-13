@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-02-13",
+    "repository": "https://github.com/wyrdness/hungry-ghost",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+  "phenomenon": {
+    "id": "hungry-ghost",
+    "name": "Hungry Ghost (餓鬼/饿鬼)",
+    "aliases": [],
+    "category": "GHOST_HAUNTING",
+    "subcategory": "Unknown",
+    "tags": [
+      "and-teachings"
+    ],
+    "status": "documented",
+    "description": {
+      "summary": "The Hungry Ghost (Chinese: 餓鬼/饿鬼 è guǐ; Japanese: 餓鬼 gaki; Sanskrit: preta) represents one of the most enduring and widespread supernatural concepts in East Asian Buddhist and folk traditions.",
+      "full": "The Hungry Ghost (Chinese: 餓鬼/饿鬼 è guǐ; Japanese: 餓鬼 gaki; Sanskrit: preta) represents one of the most enduring and widespread supernatural concepts in East Asian Buddhist and folk traditions. These tormented spirits are characterized by their insatiable hunger and thirst, condemned to suffer in one of the six realms of existence within Buddhist cosmology. With their grotesquely distended bellies and impossibly thin necks, Hungry Ghosts embody the karmic consequences of greed, selfishness, and excessive attachment to worldly pleasures. The concept of Hungry Ghosts transcends mere folklore, serving as a powerful moral and spiritual teaching tool across multiple cultures. In Buddhist philosophy, the Hungry Ghost realm (Preta realm) represents one of the three \\\"lower realms\\\" of cyclic existence, where beings suffer due to their past negative karma. The image of a creature perpetually starving yet unable to satisfy its hunger serves as a vivid metaphor for human desire and the suffering caused by attachment. In contemporary East Asian societies, the Hungry Ghost concept remains culturally significant, particularly during annual festivals dedicated to appeasing these restless spirits. The Ghost Festival, celebrated during the seventh lunar month (often called \\\"Ghost Month\\\"), sees millions of people across China, Taiwan, Singapore, Malaysia, and other regions making offerings to wandering spirits and their deceased ancestors."
+    },
+    "etymology": {
+      "origin": "Stories",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
+    }
+  },
+  "classification": {
+    "taxonomy": {
+      "category": "GHOST_HAUNTING",
+      "type": "Unknown",
+      "subtype": "Unknown",
+      "variant": "Unknown"
+    },
+    "related_phenomena": []
+  },
+  "characteristics": {
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
+    },
+    "abilities": [],
+    "behavior": {
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
+    }
+  },
+  "distribution": {
+    "range": {
+      "description": "Stories",
+      "continents": [],
+      "countries": [],
+      "regions": []
+    },
+    "hotspots": [],
+    "temporal": {
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
+    }
+  },
+  "history": {
+    "origins": {
+      "cultural_roots": "Stories",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
+    },
+    "timeline": []
+  },
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
+  "cultural": {
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
+    },
+    "popular_culture": {
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
+    }
+  },
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
+  },
+  "sources": []
+}
