@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/hungry-ghost",
     "maintainers": [
       {
@@ -16,110 +16,296 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "hungry-ghost",
-    "name": "Hungry Ghost (餓鬼/饿鬼)",
-    "aliases": [],
+    "name": "Hungry ghost",
+    "aliases": [
+      { "name": "Preta (प्रेत)", "language": "Sanskrit", "meaning": "departed one; gone forth" },
+      { "name": "餓鬼 (è guǐ)", "language": "Chinese", "meaning": "hungry ghost" },
+      { "name": "餓鬼 (gaki)", "language": "Japanese", "meaning": "hungry ghost" },
+      { "name": "ཡི་དྭགས་ (yi dwags)", "language": "Tibetan" },
+      { "name": "Peta", "language": "Pali" },
+      { "name": "Ma đói", "language": "Vietnamese" }
+    ],
     "category": "GHOST_HAUNTING",
-    "subcategory": "Unknown",
+    "subcategory": "Buddhist preta-realm being",
     "tags": [
-      "and-teachings"
+      "buddhism",
+      "preta",
+      "east-asia",
+      "south-asia",
+      "ghost-festival",
+      "obon",
+      "karma",
+      "afterlife"
     ],
     "status": "documented",
     "description": {
-      "summary": "The Hungry Ghost (Chinese: 餓鬼/饿鬼 è guǐ; Japanese: 餓鬼 gaki; Sanskrit: preta) represents one of the most enduring and widespread supernatural concepts in East Asian Buddhist and folk traditions.",
-      "full": "The Hungry Ghost (Chinese: 餓鬼/饿鬼 è guǐ; Japanese: 餓鬼 gaki; Sanskrit: preta) represents one of the most enduring and widespread supernatural concepts in East Asian Buddhist and folk traditions. These tormented spirits are characterized by their insatiable hunger and thirst, condemned to suffer in one of the six realms of existence within Buddhist cosmology. With their grotesquely distended bellies and impossibly thin necks, Hungry Ghosts embody the karmic consequences of greed, selfishness, and excessive attachment to worldly pleasures. The concept of Hungry Ghosts transcends mere folklore, serving as a powerful moral and spiritual teaching tool across multiple cultures. In Buddhist philosophy, the Hungry Ghost realm (Preta realm) represents one of the three \\\"lower realms\\\" of cyclic existence, where beings suffer due to their past negative karma. The image of a creature perpetually starving yet unable to satisfy its hunger serves as a vivid metaphor for human desire and the suffering caused by attachment. In contemporary East Asian societies, the Hungry Ghost concept remains culturally significant, particularly during annual festivals dedicated to appeasing these restless spirits. The Ghost Festival, celebrated during the seventh lunar month (often called \\\"Ghost Month\\\"), sees millions of people across China, Taiwan, Singapore, Malaysia, and other regions making offerings to wandering spirits and their deceased ancestors."
+      "summary": "Hungry ghosts (Sanskrit preta; Chinese e gui; Japanese gaki) are beings of one of the six Buddhist realms of rebirth, characterized by insatiable hunger and thirst caused by past karma of greed and attachment.",
+      "full": "The hungry ghost is a class of being in Buddhist cosmology, Sanskrit preta, occupying the preta-gati or 'realm of hungry ghosts', one of the three lower realms of saṃsāra alongside the hells and the animal realm. Hungry ghosts are typically depicted with grotesquely distended bellies and thin necks no wider than a needle's eye, expressing perpetual unfulfillable hunger and thirst as the karmic fruit of greed, miserliness, and excessive attachment in past lives. The Saddharmasmṛtyupasthāna Sūtra enumerates 36 distinct types. The concept entered Chinese and East Asian religion with the spread of Buddhism, where it merged with indigenous traditions of unhappy or improperly buried dead and gave rise to major ritual cycles: the Yulanpen Festival (Ghost Festival, 中元節) on the fifteenth day of the seventh lunar month, the Japanese Obon, and the segaki rite of feeding hungry ghosts. In Tibetan Buddhism the preta realm is one of six segments of the Bhavacakra (Wheel of Life), where Avalokiteśvara is depicted offering nectar in compassion."
     },
     "etymology": {
-      "origin": "Stories",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From Sanskrit preta (प्रेत), 'departed' or 'gone forth', from the verb pra-√i, 'to go forth, depart', a term originally used in Vedic religion for any spirit of the dead. In Buddhism preta narrowed to denote a specific class of suffering being. Chinese 餓鬼 (è guǐ) and Japanese 餓鬼 (gaki) are calque translations meaning 'hungry ghost'.",
+      "meaning": "'Hungry ghost'; lit. 'departed one' in Sanskrit, narrowed in Buddhism to denote a being of the preta realm tormented by hunger and thirst.",
+      "first_use": "The Pali Petavatthu (1st century BCE collection in the Khuddaka Nikāya of the Pali Canon) is among the earliest Buddhist texts dedicated to preta narratives."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "GHOST_HAUNTING",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Buddhist cosmological being",
+      "subtype": "Preta / hungry ghost",
+      "variant": "Indian, Chinese, Japanese, Tibetan"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "jikininki", "name": "Jikininki", "relationship": "subset", "description": "Japanese 'human-eating ghost', sometimes classed as a corpse-eating gaki" },
+      { "id": "yulanpen", "name": "Yulanpen / Ghost Festival", "relationship": "related", "description": "Major East Asian festival for feeding and releasing hungry ghosts" },
+      { "id": "obon", "name": "Obon", "relationship": "related", "description": "Japanese ancestral festival incorporating segaki rites for hungry ghosts" },
+      { "id": "bhavacakra", "name": "Bhavacakra", "relationship": "related", "description": "Tibetan Wheel of Life depicting the preta realm as one of six gati" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Distended belly", "description": "Massively swollen, bloated stomach perpetually empty", "frequency": "always" },
+        { "feature": "Pin-thin neck and needle-eye mouth", "description": "Throat and mouth so narrow that food and water cannot pass to satisfy the belly", "frequency": "always" },
+        { "feature": "Emaciated limbs", "description": "Skeletal arms and legs accentuating the imbalance with the swollen belly", "frequency": "common" },
+        { "feature": "Burning mouth", "description": "In yujia yankou ('flaming mouth') tradition, the mouth bursts into flame whenever food approaches", "frequency": "common" },
+        { "feature": "Teardrop / paisley body shape", "description": "Tibetan Buddhist iconography frequently renders pretas with a teardrop or paisley silhouette", "frequency": "occasional" }
+      ],
+      "morphology": "Anthropomorphic but grotesquely deformed: tall, gaunt, with a swollen belly, cadaverous limbs, and a constricted neck and mouth. Iconographic conventions are well-established in Buddhist art from Gandharan reliefs through medieval Japanese scrolls."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Invisibility to most humans", "description": "Generally unseen except by those with karmic affinity, ritual specialists, or clairvoyant practitioners", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Causing illness and misfortune", "description": "Neglected hungry ghosts may afflict the living with illness, bad luck, or unease", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Reception of dedicated offerings", "description": "Can be temporarily relieved by offerings made through Buddhist or Daoist ritual; otherwise food turns to fire, pus, or filth in their mouths", "frequency": "always", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "variable",
+      "social_structure": "solitary",
+      "habitat_preference": ["graveyards", "abandoned places", "crossroads", "the preta realm of Buddhist cosmology", "places of past violent or unhappy death"],
+      "diet": "Continually seeks food and drink; in most accounts, food and water transform into fire, blood, pus, or filth before it can be consumed. Released and pacified by ritual offerings during the Ghost Festival, Obon, and segaki rites.",
+      "patterns": [
+        "Activity peaks during the seventh lunar month (Ghost Month) in Chinese tradition",
+        "Drawn to ritual food offerings and burning of joss money",
+        "Believed especially active around the Ullambana / Yulanpen full moon",
+        "Particularly numerous among those who died in greed, violence, or without descendants"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Stories",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Hungry-ghost belief follows the geographic spread of Buddhism. Doctrinally rooted in South Asia (India, Nepal, Sri Lanka), it became a major popular tradition across China, Taiwan, Japan, Korea, Vietnam, Tibet, Mongolia, and Southeast Asia (Thailand, Myanmar, Cambodia, Laos).",
+      "continents": ["Asia"],
+      "countries": ["India", "Nepal", "Sri Lanka", "China", "Taiwan", "Japan", "Korea", "Vietnam", "Tibet", "Mongolia", "Thailand", "Myanmar", "Cambodia", "Laos", "Singapore", "Malaysia"],
+      "regions": [
+        "South Asia",
+        "East Asia",
+        "Southeast Asia",
+        "Tibetan plateau",
+        "Sinosphere",
+        "Theravāda Buddhist countries"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Chinese-speaking world during Ghost Month",
+        "location": {
+          "description": "Mainland China, Taiwan, Hong Kong, Singapore, Malaysia, Vietnam during the seventh lunar month",
+          "country": "China"
+        },
+        "peak_period": "Annual; seventh lunar month",
+        "notes": "Yulanpen / Zhongyuan Festival on the 15th day of the seventh lunar month is the central calendrical event; the entire month is widely treated as 'Ghost Month' with extensive ritual offerings."
+      },
+      {
+        "name": "Japanese Obon",
+        "location": {
+          "description": "Japan",
+          "country": "Japan"
+        },
+        "peak_period": "Mid-July (Tokyo) and mid-August (most of the country)",
+        "notes": "Obon ancestral festival incorporates the segaki rite for hungry ghosts; the medieval Hungry Ghosts Scroll (Gaki-zōshi) is held by the Kyoto National Museum and is designated a National Treasure."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "c. 1st c. BCE",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Petavatthu, Pali Canon"
+      },
+      "peak_activity_periods": [
+        { "period": "Han to Tang dynasties (c. 1st–9th c. CE)", "description": "Translation of preta sutras into Chinese; institutionalization of the Yulanpen Festival under Tang sponsorship" },
+        { "period": "Heian and Kamakura Japan (9th–13th c.)", "description": "Development of Obon and segaki, and production of the Gaki-zōshi" }
+      ],
+      "seasonal_patterns": "Heaviest ritual activity falls during the seventh lunar month (Ghost Month), peaking on the 15th day (Yulanpen / Zhongyuan), and during Obon in Japan."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Stories",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Rooted in Indian Buddhist cosmology, where preta is one of the six gati (rebirth destinations). The concept absorbed pre-existing Indic notions of restless dead and was elaborated in Mahāyāna and Tantric traditions across Asia.",
+      "earliest_accounts": "The Pali Petavatthu (1st century BCE) is among the earliest collections of preta narratives. The Avadānaśataka (compiled 2nd–4th century CE) and the Saddharmasmṛtyupasthāna Sūtra (which enumerates 36 types of preta) are key Sanskrit sources.",
+      "folklore_connections": "Doctrinally Buddhist but absorbed into Daoist and folk Chinese ancestor traditions, Shintō ritual in Japan, and Bon traditions in Tibet. The Yulanpen Sutra, telling of Maudgalyāyana (Mulian) saving his hungry-ghost mother, anchors the Ghost Festival."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "Pre-contact", "event": "Compilation of the Pali Petavatthu, an early collection of preta tales in the Khuddaka Nikāya", "significance": "Earliest extant Buddhist textual corpus dedicated to hungry ghosts", "source": "Petavatthu (Pali Canon)" },
+      { "date": "Pre-contact", "event": "Avadānaśataka ('One Hundred Stories') compiled in northwest India", "significance": "Important early Sanskrit collection containing preta narratives", "source": "Avadānaśataka, c. 2nd–4th c. CE" },
+      { "date": "Pre-contact", "event": "Translation of the Yulanpen Sutra (盂蘭盆經) into Chinese, attributed to Dharmarakṣa (3rd c. CE)", "significance": "Foundational scripture of the Chinese Ghost Festival, telling of Maudgalyāyana / Mulian saving his hungry-ghost mother", "source": "Yulanpen Sutra (Taishō Tripiṭaka 685)" },
+      { "date": "Pre-contact", "event": "Yulanpen Festival institutionalized under imperial sponsorship in Tang dynasty China", "significance": "The Ghost Festival becomes a major calendrical observance across East Asia", "source": "Teiser (1988), The Ghost Festival in Medieval China" },
+      { "date": "Pre-contact", "event": "Production of the Gaki-zōshi (Hungry Ghosts Scroll) in Heian / Kamakura Japan, late 12th century", "significance": "Central work of medieval Japanese Buddhist art on the preta realm; National Treasure of Japan", "source": "Gaki-zōshi, Kyoto National Museum" },
+      { "date": "1988-01-01", "event": "Stephen Teiser publishes The Ghost Festival in Medieval China (Princeton)", "significance": "Definitive English-language scholarly study of Yulanpen and the Chinese hungry-ghost tradition", "source": "Teiser, S. F. (1988)" },
+      { "date": "2008-01-01", "event": "Andy Rotman publishes Thus Have I Seen: Visualizing Faith in Early Indian Buddhism", "significance": "Modern study including significant analysis of preta imagery in Indian Buddhist narrative", "source": "Rotman, A. (2008)" }
+    ],
+    "modern_era": "Hungry-ghost belief remains active across Buddhist Asia. The Ghost Festival continues to draw mass participation in mainland China, Taiwan, Hong Kong, Singapore, and Malaysia, with paper offerings, joss-money burning, and roadside food laid out for wandering pretas. In Japan, segaki and Obon fuse Buddhist and ancestral observance. Western popular interest in pretas has grown via Tibetan Buddhism and through psychological adaptations such as Gabor Maté's work on addiction, In the Realm of Hungry Ghosts (2008), which uses the preta as a metaphor for craving."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "c. 1st c. BCE", "latest": "2026" }
     },
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "hungry-ghost-evidence-petavatthu",
+        "type": "scripture",
+        "name": "Petavatthu (Pali Canon)",
+        "date": "c. 1st c. BCE",
+        "description": "Pali collection of fifty-one verse narratives concerning pretas in the Khuddaka Nikāya.",
+        "status": "verified",
+        "analysis": "Among the earliest Buddhist texts focused specifically on hungry ghosts; canonical authority in Theravāda tradition.",
+        "source": "Pali Canon, Khuddaka Nikāya"
+      },
+      {
+        "id": "hungry-ghost-evidence-yulanpen-sutra",
+        "type": "scripture",
+        "name": "Yulanpen Sutra",
+        "date": "c. 3rd c. CE",
+        "description": "Foundational scripture for the Chinese Ghost Festival, narrating the Buddha's disciple Maudgalyāyana / Mulian rescuing his mother from the preta realm through the offering of food to the saṃgha.",
+        "status": "verified",
+        "analysis": "Anchors the ritual cycle of Yulanpen and the East Asian hungry-ghost festival complex.",
+        "source": "Taishō Tripiṭaka 685"
+      },
+      {
+        "id": "hungry-ghost-evidence-gaki-zoshi",
+        "type": "manuscript / scroll",
+        "name": "Gaki-zōshi (Hungry Ghosts Scroll)",
+        "date": "late 12th c.",
+        "description": "Heian/Kamakura-period Japanese illuminated handscroll depicting realms of hungry ghosts, held by the Kyoto National Museum and designated a National Treasure of Japan.",
+        "status": "verified",
+        "analysis": "Major artistic and iconographic source for Japanese hungry-ghost imagery.",
+        "source": "Kyoto National Museum collection"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Buddhist karmic-realm doctrine",
+        "description": "Hungry ghosts are real beings inhabiting one of the six gati of saṃsāra, the consequence of greed, miserliness, and attachment. They can be relieved temporarily through dedicated offerings (puṇya) and ultimately liberated by the dharma.",
+        "proponents": ["Theravāda Buddhist tradition", "Mahāyāna and Vajrayāna traditions"],
+        "evidence_cited": ["Pali Petavatthu", "Saddharmasmṛtyupasthāna Sūtra (36 types of preta)", "Yulanpen Sutra"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Religious-studies and historical analysis",
+        "description": "Modern scholarship treats hungry ghosts as a doctrinal and cultural complex rather than a literal supernatural phenomenon, examining how the preta serves theological, social, ethical, and political functions across South, East, and Southeast Asia.",
+        "proponents": ["Stephen F. Teiser", "Andy Rotman", "William R. LaFleur"],
+        "evidence_cited": ["Comparative textual analysis", "Ritual ethnography of Yulanpen and Obon", "Iconographic analysis of the Gaki-zōshi and Bhavacakra"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Psychological and metaphorical reading",
+        "description": "Hungry-ghost imagery has been adopted as a metaphor for human craving, addiction, and consumer culture, most prominently by physician Gabor Maté in In the Realm of Hungry Ghosts (2008).",
+        "proponents": ["Gabor Maté", "Contemporary mindfulness and addiction-recovery writers"],
+        "evidence_cited": ["Clinical observations of addictive craving", "Cross-cultural prevalence of the unsatisfiable-hunger image"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Pali Buddhist Petavatthu tradition",
+        "Chinese Yulanpen / Ghost Month observance",
+        "Japanese Obon and segaki",
+        "Tibetan Bhavacakra preta-realm iconography",
+        "Vietnamese Vu Lan festival"
+      ],
+      "stories": [
+        "Maudgalyāyana / Mulian rescues his hungry-ghost mother (Yulanpen Sutra)",
+        "The Saddharmasmṛtyupasthāna Sūtra catalog of 36 types of preta",
+        "Mengshan Shishi (蒙山施食) evening rite stories",
+        "Yujia yankou (瑜伽燄口) flaming-mouth feeding-rite legends"
+      ],
+      "beliefs": "Living relatives are responsible for properly memorializing and feeding deceased ancestors so that they avoid rebirth as hungry ghosts. During the seventh lunar month, the gates of the lower realms are believed to open and wandering pretas roam among the living, requiring offerings."
+    },
+    "indigenous": {
+      "cultures": ["Theravāda Buddhist communities (South and Southeast Asia)", "Mahāyāna Buddhist communities (East Asia, Vietnam)", "Vajrayāna Buddhist communities (Tibet, Mongolia, Bhutan)"],
+      "significance": "The preta realm is a load-bearing element of Buddhist cosmology and ethics in living traditions across Asia, used in teaching, ritual, and devotional practice.",
+      "sensitivity_note": "Hungry ghosts are part of living religious practice, not merely 'folklore'. Treat ritual practices and sutra texts as authoritative within their traditions; avoid reducing pretas to a Halloween-style ghost.",
+      "respect_guidelines": "Cite primary sutra sources (Petavatthu, Yulanpen Sutra, Saddharmasmṛtyupasthāna Sūtra) and recognized scholarly authorities (Teiser, Rotman, LaFleur). Distinguish doctrinal teaching, ritual practice, and metaphorical / psychological reuse."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "The Ghost Festival in Medieval China — Stephen F. Teiser (1988)",
+        "Liquid Life: Abortion and Buddhism in Japan — William R. LaFleur (1992)",
+        "In the Realm of Hungry Ghosts — Gabor Maté (2008)",
+        "Thus Have I Seen — Andy Rotman (2008)"
+      ],
+      "film_tv": [
+        "Hungry Ghosts (Australian SBS limited series, 2020)",
+        "Coverage of the Ghost Festival in numerous East Asian films and dramas"
+      ],
+      "games": [
+        "Phasmophobia and other supernatural games include preta-style ghost archetypes",
+        "Stranger of Sword City and Yo-kai Watch feature gaki-style yokai"
+      ],
+      "music": [],
+      "other": [
+        "Annual Yulanpen / Zhongyuan Festival observances in mainland China, Taiwan, Hong Kong, Singapore, Malaysia, and Vietnam",
+        "Annual Obon festival in Japan with segaki rites",
+        "Mengshan Shishi and yujia yankou rituals performed in monasteries"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Stephen F. Teiser", "affiliation": "Princeton University (religious studies)", "contribution": "Definitive English-language study of Yulanpen and the medieval Chinese ghost festival; major work on the Ten Kings of Hell tradition", "period": "1980s–present" },
+      { "name": "Andy Rotman", "affiliation": "Smith College (religion)", "contribution": "Studies of Indian Buddhist narrative including preta imagery", "period": "2000s–present" },
+      { "name": "William R. LaFleur", "affiliation": "University of Pennsylvania (religious studies, d. 2010)", "contribution": "Studies of Japanese Buddhism and the gaki-zōshi tradition", "period": "1970s–2010" },
+      { "name": "Gabor Maté", "affiliation": "Independent (physician, addiction medicine)", "contribution": "Popular reframing of the preta as metaphor for craving and addiction in In the Realm of Hungry Ghosts (2008)", "period": "2000s–present" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Active scholarly areas include comparative textual study of preta sutras, ethnography of Ghost Festival and Obon in diaspora communities, and ongoing reception of hungry-ghost imagery in Western Buddhist and addiction-recovery contexts."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "teiser-1988", "type": "book", "title": "The Ghost Festival in Medieval China", "authors": ["Stephen F. Teiser"], "publication": "Princeton University Press", "date": "1988", "isbn": "978-0-691-02677-0" },
+    { "id": "rotman-2008", "type": "book", "title": "Thus Have I Seen: Visualizing Faith in Early Indian Buddhism", "authors": ["Andy Rotman"], "publication": "Oxford University Press", "date": "2008", "isbn": "978-0-19-536615-7" },
+    { "id": "lafleur-1989", "type": "article", "title": "Hungry Ghosts and Hungry People: Somaticity and Rationality in Medieval Japan", "authors": ["William R. LaFleur"], "publication": "in Fragments for a History of the Human Body, ed. Michel Feher", "date": "1989" },
+    { "id": "mate-2008", "type": "book", "title": "In the Realm of Hungry Ghosts: Close Encounters with Addiction", "authors": ["Gabor Maté"], "publication": "Knopf Canada", "date": "2008", "isbn": "978-0-676-97740-7" },
+    { "id": "wikipedia-hungry-ghost", "type": "website", "title": "Hungry ghost", "url": "https://en.wikipedia.org/wiki/Hungry_ghost", "publication": "Wikipedia", "accessed": "2026-05-07" }
+  ]
 }
